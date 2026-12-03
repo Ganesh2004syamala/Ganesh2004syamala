@@ -24,7 +24,7 @@ I build database-backed web applications using **Java, Spring Boot, Spring Secur
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| | **[Smart Weather Analytics & Airline Delay-Risk](https://github.com/Ganesh2004syamala/Smart_Weather_Analytics_Airline_Delay-Risk)** | Full-stack weather intelligence app with live Open-Meteo forecasts, 7-day analytics charts, multi-city comparison, airline delay-risk scoring, user login/registration, and MySQL persistence. | Java, Spring Boot, Spring Security, MySQL, Thymeleaf, Chart.js, Docker | | Full-stack weather intelligence app with live Open-Meteo forecasts, 7-day analytics charts, multi-city comparison, airline delay-risk scoring, user login/registration, and MySQL persistence. | Java, Spring Boot, Spring Security, MySQL, Thymeleaf, Chart.js, Docker |
+| **[Smart Weather Analytics & Airline Delay-Risk](https://github.com/Ganesh2004syamala/Smart_Weather_Analytics_Airline_Delay-Risk)** | Full-stack weather intelligence app with live Open-Meteo forecasts, 7-day analytics charts, multi-city comparison, airline delay-risk scoring, user login/registration, and MySQL persistence. | Java, Spring Boot, Spring Security, MySQL, Thymeleaf, Chart.js, Docker |
 | **[Sea Cities](https://github.com/Ganesh2004syamala/Sea_cities)** | Responsive beach tourism and coastal safety platform displaying destination insights, local activities, weather updates, and safety alerts. | HTML5, CSS3, JavaScript, Bootstrap, MySQL |
 
 ---
